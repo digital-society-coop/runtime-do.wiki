@@ -1,1 +1,0 @@
-This wiki captures requirements and options considered before setting out to build a general purpose service runtime.
